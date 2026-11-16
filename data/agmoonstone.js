@@ -903,13 +903,13 @@ Once used, this ability cannot be used again until a long rest.`,
         "visible": true
     },
     {
-        "title": "Sample",
-        "cost": 0,
-        "quantity": 0,
-        "overview": ``,
-        "description": ``,
-        "img": "./images/",
-        "visible": false
+        "title": "Forceskin",
+        "cost": 1500,
+        "quantity": 1,
+        "overview": `Not even a Rabbi can take this from you`,
+        "description": `This ultra-thin, feather-light undergarment can be worn under any clothing or armor. It grants the wearer resistance to <b>force</b> damage.`,
+        "img": "https://i5.walmartimages.com/seo/Plcasen-Men-s-Women-s-Well-Fit-Unitard-Full-Body-Tights-Suit-Costumes-Spandex-Zentai-Bodysuit_42d3b451-d093-4d14-93bd-51949bbfa653.a6cd245332938086d10a25ec6a786495.jpeg",
+        "visible": true
     },
     {
         "title": "Sample",
