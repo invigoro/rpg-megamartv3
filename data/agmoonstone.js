@@ -912,6 +912,55 @@ Once used, this ability cannot be used again until a long rest.`,
         "visible": true
     },
     {
+        "title": "Lock Chalk",
+        "cost": 400,
+        "quantity": 1,
+        "overview": ``,
+        "description": `This magical piece of chalk can help you get out of tough spots. As an action, you can use it to draw a doorway with a lock and handle onto a non-magical barrier's surface,
+        such as a castle wall or a panel of wood. You can then make a <b>DC 10 Sleight of Hand (INT)</b> check to unlock the door. The DC is the same for any barrier of thickness 3 ft. or less. 
+        Each additional foot of thickness adds 5 to the DC. 
+        <br><br>Once the door is unlocked, it can be opened to the other side of the barrier. This magic lasts for 1 minute from when the door is first opened. When the effect ends, the door shuts, and the surface re-seals the opening as if the door had never been there.
+        <br><br>Each piece of chalk is large enough for 1d6+10 uses.`,
+        "img": "https://www.workshopplus.com/cdn/shop/products/c_95928bda-0d60-4edc-ba35-d1858efa1b76_594x594.jpg",
+        "visible": true
+    },
+    {
+        "title": "Sample",
+        "cost": 0,
+        "quantity": 0,
+        "overview": ``,
+        "description": ``,
+        "img": "./images/",
+        "visible": false
+    },
+    {
+        "title": "Sample",
+        "cost": 0,
+        "quantity": 0,
+        "overview": ``,
+        "description": ``,
+        "img": "./images/",
+        "visible": false
+    },
+    {
+        "title": "Sample",
+        "cost": 0,
+        "quantity": 0,
+        "overview": ``,
+        "description": ``,
+        "img": "./images/",
+        "visible": false
+    },
+    {
+        "title": "Sample",
+        "cost": 0,
+        "quantity": 0,
+        "overview": ``,
+        "description": ``,
+        "img": "./images/",
+        "visible": false
+    },
+    {
         "title": "Sample",
         "cost": 0,
         "quantity": 0,
